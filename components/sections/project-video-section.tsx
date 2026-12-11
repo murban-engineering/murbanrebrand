@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef } from "react";
 
 const vimeoOrigin = "https://player.vimeo.com";
 const videoSrc =
-  "https://player.vimeo.com/video/1191095730?autoplay=1&muted=1&loop=1&autopause=0&playsinline=1&controls=0&api=1&player_id=projects-video-player";
+  "https://player.vimeo.com/video/1191095730?h=5d7679828f&autoplay=1&muted=1&loop=1&autopause=0&playsinline=1&controls=0&api=1&player_id=projects-video-player";
 
 export function ProjectVideoSection() {
   const iframeRef = useRef<HTMLIFrameElement>(null);
@@ -46,7 +46,9 @@ export function ProjectVideoSection() {
           src={videoSrc}
           title="MURBAN ENGINEERING LTD projects video"
           className="pointer-events-none absolute left-1/2 top-1/2 h-[56.25vw] min-h-full w-[177.78vh] min-w-full -translate-x-1/2 -translate-y-1/2 border-0"
-          allow="autoplay"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+          allowFullScreen
         />
       </div>
     </section>
