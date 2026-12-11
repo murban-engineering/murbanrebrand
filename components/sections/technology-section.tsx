@@ -61,25 +61,25 @@ function ScrollRevealText({ text }: { text: string }) {
 
 const sideImages = [
   {
-    src: "/images/magnetic Flux Leakage 1.jpg",
+    src: "/images/magnetic Flux Leakage 1.webp",
     alt: "Tank inspection platform",
     position: "left",
     span: 1,
   },
   {
-    src: "/images/Pipes.JPG",
+    src: "/images/Pipes.webp",
     alt: "Industrial fire line piping",
     position: "left",
     span: 1,
   },
   {
-    src: "/images/DSCN4103.JPG",
+    src: "/images/DSCN4103.webp",
     alt: "Horizontal vessel installation",
     position: "right",
     span: 1,
   },
   {
-    src: "/images/DSCN4117.JPG",
+    src: "/images/DSCN4117.webp",
     alt: "Storage vessels and access stairways",
     position: "right",
     span: 1,
@@ -130,7 +130,7 @@ const industries: Industry[] = [
   },
   {
     title: "Power & Steam Generation",
-    imageSrc: "/images/power and steam.jpg",
+    imageSrc: "/images/power and steam.webp",
     imageAlt: "Power and steam facility with industrial stacks",
     assetsCovered: "Boilers, heat exchangers, pressure vessels, steam lines",
     keyServices: [
@@ -146,7 +146,7 @@ const industries: Industry[] = [
   },
   {
     title: "Storage & Logistics Terminals",
-    imageSrc: "/pexels-diego-f-parra-33199-24244233.jpg",
+    imageSrc: "/pexels-diego-f-parra-33199-24244233.webp",
     imageAlt: "Storage and logistics terminal with bulk tanks",
     assetsCovered: "Bulk liquid tanks, LPG spheres, loading lines, depot infrastructure",
     keyServices: [
@@ -166,7 +166,7 @@ const industries: Industry[] = [
   },
   {
     title: "Food Processing Industry",
-    imageSrc: "/images/food industry.jpg",
+    imageSrc: "/images/food industry.webp",
     imageAlt: "Food processing production facility",
     assetsCovered: "Stainless tanks, pressure vessels, food-grade pipelines, steam boilers",
     keyServices: [
@@ -182,7 +182,7 @@ const industries: Industry[] = [
   },
   {
     title: "Renewable Energy & Geothermal",
-    imageSrc: "/images/renewable energy.jpg",
+    imageSrc: "/images/renewable energy.webp",
     imageAlt: "Renewable energy and geothermal infrastructure",
     assetsCovered: "Geothermal drilling rigs, solar plants, wind support structures",
     keyServices: [
@@ -198,7 +198,7 @@ const industries: Industry[] = [
   },
   {
     title: "Rail Industry",
-    imageSrc: "/images/rail industry.jpg",
+    imageSrc: "/images/rail industry.webp",
     imageAlt: "Rail industry yard and wagons",
     assetsCovered: "Rail wagons, bogies, bridges, storage depots, fuel tanks",
     keyServices: [
@@ -215,7 +215,7 @@ const industries: Industry[] = [
   },
   {
     title: "Shipping & Marine Industry",
-    imageSrc: "/images/shippingand marine.jpg",
+    imageSrc: "/images/shippingand marine.webp",
     imageAlt: "Marine and shipping terminal with industrial piping",
     assetsCovered:
       "Cargo tanks, ballast tanks, marine pipelines, ship hulls, offshore loading arms, vessel pressure systems, tankers, offshore platforms",
@@ -314,6 +314,7 @@ export function TechnologySection() {
                       src={img.src || "/placeholder.svg"}
                       alt={img.alt}
                       fill
+                      sizes="22vw"
                       className="object-cover"
                     />
                   </div>
@@ -331,9 +332,10 @@ export function TechnologySection() {
               }}
             >
               <Image
-                src="/images/DSCN4156.JPG"
+                src="/images/DSCN4156.webp"
                 alt="MURBAN industrial storage installation"
                 fill
+                sizes="100vw"
                 className="object-cover"
               />
               <div className="absolute inset-0 bg-foreground/40" />
@@ -400,6 +402,7 @@ export function TechnologySection() {
                       src={img.src || "/placeholder.svg"}
                       alt={img.alt}
                       fill
+                      sizes="22vw"
                       className="object-cover"
                     />
                   </div>

@@ -38,7 +38,7 @@ export function ContactSection() {
           className="relative min-h-[360px] p-8 md:min-h-[520px] md:p-12"
           style={{
             backgroundImage:
-              `linear-gradient(135deg, rgba(33,49,100,0.78), rgba(24,33,66,0.92)), url('${withBlobImageBase("/images/contactusbg.png")}')`,
+              `linear-gradient(135deg, rgba(33,49,100,0.78), rgba(24,33,66,0.92)), url('${withBlobImageBase("/images/contactusbg.webp")}')`,
             backgroundSize: "cover",
             backgroundPosition: "center",
           }}

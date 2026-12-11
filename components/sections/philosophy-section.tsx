@@ -8,14 +8,14 @@ import { serviceCategories, services } from "@/lib/services";
 import { TestimonialsSection } from "./testimonials-section";
 
 const technologyTrainingPartnerLogos = [
-  "/images/Screenshot 2026-04-27 203523.png",
-  "/images/Screenshot 2026-04-27 203527.png",
-  "/images/Screenshot 2026-04-27 203532.png",
-  "/images/Screenshot 2026-04-27 203536.png",
-  "/images/Screenshot 2026-04-27 203541.png",
-  "/images/Screenshot 2026-04-27 203545.png",
-  "/images/Screenshot 2026-04-27 203549.png",
-  "/images/Screenshot 2026-04-27 203554.png",
+  "/images/Screenshot 2026-04-27 203523.webp",
+  "/images/Screenshot 2026-04-27 203527.webp",
+  "/images/Screenshot 2026-04-27 203532.webp",
+  "/images/Screenshot 2026-04-27 203536.webp",
+  "/images/Screenshot 2026-04-27 203541.webp",
+  "/images/Screenshot 2026-04-27 203545.webp",
+  "/images/Screenshot 2026-04-27 203549.webp",
+  "/images/Screenshot 2026-04-27 203554.webp",
 ];
 
 export function PhilosophySection() {
@@ -131,9 +131,10 @@ export function PhilosophySection() {
                 }}
               >
                 <Image
-                  src="/new5.jpg"
+                  src="/new5.webp"
                   alt="Field technician backpack kit"
                   fill
+                  sizes="(max-width: 767px) 90vw, 50vw"
                   className="object-cover"
                 />
               </div>
@@ -149,9 +150,10 @@ export function PhilosophySection() {
                 }}
               >
                 <Image
-                  src="/new6.jpg"
+                  src="/new6.webp"
                   alt="Technical field gear setup"
                   fill
+                  sizes="(max-width: 767px) 90vw, 50vw"
                   className="object-cover"
                 />
               </div>
@@ -167,11 +169,9 @@ export function PhilosophySection() {
         <div ref={servicesHeroRef} className="relative h-[220vh]">
           <div className="sticky top-0 h-screen overflow-hidden">
             <Image
-              src="/images/aerial-view-gas-oil-refinery-oil-industry.jpg"
+              src="/images/aerial-view-gas-oil-refinery-oil-industry.webp"
               alt="Aerial view of gas and oil refinery"
               fill
-              priority
-              fetchPriority="high"
               className="object-cover"
               sizes="100vw"
             />

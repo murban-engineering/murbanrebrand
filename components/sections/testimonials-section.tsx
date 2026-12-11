@@ -40,7 +40,7 @@ export function TestimonialsSection() {
         <div className="grid min-h-screen grid-cols-1 md:grid-cols-2">
           <div className="relative flex min-h-[50vh] items-center justify-center overflow-hidden px-6 py-24 text-center md:min-h-screen md:px-12 lg:px-20">
             <Image
-              src="/images/NDT Inspection Services.jpg"
+              src="/images/NDT Inspection Services.webp"
               alt="Inspection services background"
               fill
               className="object-cover"
@@ -59,7 +59,7 @@ export function TestimonialsSection() {
 
           <div className="relative flex min-h-[50vh] items-center justify-center overflow-hidden px-6 py-24 text-center md:min-h-screen md:px-12 lg:px-20">
             <Image
-              src="/images/fabrication.jpg"
+              src="/images/fabrication.webp"
               alt="Fabrication services background"
               fill
               className="object-cover"

@@ -180,16 +180,16 @@ const ServiceCard = ({
 };
 
 const serviceCardImages = [
-  "/images/magnetic Flux Leakage 1.jpg",
-  "/images/Pipes.JPG",
-  "/images/DSCN4103.JPG",
-  "/images/DSCN4117.JPG",
-  "/images/DSCF5799.JPG",
-  "/images/DSCN4156.JPG",
-  "/images/0615281f-0698-4990-b2b8-72f600089fd6.jpg",
-  "/images/welder.jpg",
-  "/images/DSCN4103.JPG",
-  "/images/DSCN4156.JPG",
+  "/images/magnetic Flux Leakage 1.webp",
+  "/images/Pipes.webp",
+  "/images/DSCN4103.webp",
+  "/images/DSCN4117.webp",
+  "/images/DSCF5799.webp",
+  "/images/DSCN4156.webp",
+  "/images/0615281f-0698-4990-b2b8-72f600089fd6.webp",
+  "/images/welder.webp",
+  "/images/DSCN4103.webp",
+  "/images/DSCN4156.webp",
 ];
 
 const getServiceCardImage = (index: number) =>
@@ -2088,14 +2088,14 @@ const advancedNdtServices = allServices.filter(s => advancedNdtTitles.includes(s
 const engineeringAssessmentServices = allServices.filter(s => engineeringAssessmentTitles.includes(s.title));
 
 const technologyTrainingPartnerLogos = [
-  "/images/Screenshot 2026-04-27 203523.png",
-  "/images/Screenshot 2026-04-27 203527.png",
-  "/images/Screenshot 2026-04-27 203532.png",
-  "/images/Screenshot 2026-04-27 203536.png",
-  "/images/Screenshot 2026-04-27 203541.png",
-  "/images/Screenshot 2026-04-27 203545.png",
-  "/images/Screenshot 2026-04-27 203549.png",
-  "/images/Screenshot 2026-04-27 203554.png",
+  "/images/Screenshot 2026-04-27 203523.webp",
+  "/images/Screenshot 2026-04-27 203527.webp",
+  "/images/Screenshot 2026-04-27 203532.webp",
+  "/images/Screenshot 2026-04-27 203536.webp",
+  "/images/Screenshot 2026-04-27 203541.webp",
+  "/images/Screenshot 2026-04-27 203545.webp",
+  "/images/Screenshot 2026-04-27 203549.webp",
+  "/images/Screenshot 2026-04-27 203554.webp",
 ];
 
 const Services = () => {

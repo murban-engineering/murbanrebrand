@@ -11,14 +11,14 @@ export function GallerySection() {
   const rafRef = useRef<number | null>(null);
 
   const images = [
-    { src: "/images/DSCF5799.JPG", alt: "Industrial plant view" },
-    { src: "/images/Pipes.JPG", alt: "Industrial piping systems" },
-    { src: "/images/DSCN4103.JPG", alt: "Refinery operations" },
-    { src: "/images/DSCN4117.JPG", alt: "Industrial silos complex" },
-    { src: "/images/DSCN4156.JPG", alt: "Modern industrial facility" },
-    { src: "/images/0615281f-0698-4990-b2b8-72f600089fd6.jpg", alt: "Modern factory building" },
-    { src: "/images/welder.jpg", alt: "Pipeline construction work" },
-    { src: "/images/magnetic Flux Leakage 1.jpg", alt: "Storage tank farm" },
+    { src: "/images/DSCF5799.webp", alt: "Industrial plant view" },
+    { src: "/images/Pipes.webp", alt: "Industrial piping systems" },
+    { src: "/images/DSCN4103.webp", alt: "Refinery operations" },
+    { src: "/images/DSCN4117.webp", alt: "Industrial silos complex" },
+    { src: "/images/DSCN4156.webp", alt: "Modern industrial facility" },
+    { src: "/images/0615281f-0698-4990-b2b8-72f600089fd6.webp", alt: "Modern factory building" },
+    { src: "/images/welder.webp", alt: "Pipeline construction work" },
+    { src: "/images/magnetic Flux Leakage 1.webp", alt: "Storage tank farm" },
   ];
 
   const calculateHeight = useCallback(() => {
@@ -131,8 +131,7 @@ export function GallerySection() {
                   alt={image.alt}
                   fill
                   className="object-cover"
-                  loading={index < 2 ? "eager" : "lazy"}
-                  priority={index < 2}
+                  loading="lazy"
                   sizes="(max-width: 768px) 85vw, (max-width: 1024px) 60vw, 45vw"
                 />
               </div>
