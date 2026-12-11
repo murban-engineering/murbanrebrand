@@ -4,22 +4,22 @@ import { FadeImage } from "@/components/fade-image";
 
 const features = [
   {
-    image: "/images/DSCF5799.JPG",
+    image: "/images/DSCF5799.webp",
   },
   {
-    image: "/images/DSCN4103.JPG",
+    image: "/images/DSCN4103.webp",
   },
   {
-    image: "/images/DSCN4156.JPG",
+    image: "/images/DSCN4156.webp",
   },
   {
-    image: "/images/DSCN4117.JPG",
+    image: "/images/DSCN4117.webp",
   },
   {
-    image: "/images/welder.jpg",
+    image: "/images/welder.webp",
   },
   {
-    image: "/images/DSCF5799.JPG",
+    image: "/images/DSCF5799.webp",
   },
 ];
 
@@ -46,6 +46,7 @@ export function FeaturedProductsSection() {
                 src={feature.image || "/placeholder.svg"}
                 alt={`Service image ${index + 1}`}
                 fill
+                sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
                 className="object-cover group-hover:scale-105"
               />
             </div>

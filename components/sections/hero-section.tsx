@@ -14,19 +14,19 @@ const sideImages = [
     span: 1,
   },
   {
-    src: "/new2.jpg",
+    src: "/new2.webp",
     alt: "Industrial operations site",
     position: "left",
     span: 1,
   },
   {
-    src: "/new3.JPG",
+    src: "/new3.webp",
     alt: "Plant and pipeline infrastructure",
     position: "right",
     span: 1,
   },
   {
-    src: "/new4.jpg",
+    src: "/new4.webp",
     alt: "Industrial storage and processing",
     position: "right",
     span: 1,
@@ -110,6 +110,7 @@ export function HeroSection() {
                     src={img.src || "/placeholder.svg"}
                     alt={img.alt}
                     fill
+                    sizes="22vw"
                     className="object-cover"
                   />
                 </div>
@@ -127,11 +128,12 @@ export function HeroSection() {
               }}
             >
               <Image
-                src="/ChatGPT Image May 11, 2026, 06_30_27 PM.png"
+                src="/ChatGPT Image May 11, 2026, 06_30_27 PM.webp"
                 alt="MURBAN ENGINEERING LTD industrial services hero image"
                 fill
+                sizes="100vw"
                 className="object-cover"
-                priority
+                preload
               />
               
               {/* Overlay Text - Fades out first */}
@@ -142,12 +144,12 @@ export function HeroSection() {
                 <div className="w-full bg-gradient-to-t from-black/70 via-black/40 to-transparent px-6 pb-20 pt-20 text-white md:px-12 md:pb-14 md:pt-24 lg:px-16">
                   <div className="relative h-[7rem] w-[16.5rem] drop-shadow-[0_2px_8px_rgba(0,0,0,0.35)] md:h-[11rem] md:w-[26rem]" aria-label="MURBAN ENGINEERING LTD">
                     <Image
-                      src="/images/MURBANLOGOFINAL TODAY.png"
+                      src="/images/MURBANLOGOFINAL TODAY.webp"
                       alt="MURBAN ENGINEERING LTD"
                       fill
                       className="object-contain object-left"
                       sizes="(min-width: 768px) 26rem, 16.5rem"
-                      priority
+                      loading="eager"
                     />
                   </div>
                   <p className="mt-4 max-w-3xl text-sm leading-relaxed text-white/90 md:text-base">
@@ -194,6 +196,7 @@ export function HeroSection() {
                     src={img.src || "/placeholder.svg"}
                     alt={img.alt}
                     fill
+                    sizes="22vw"
                     className="object-cover"
                   />
                 </div>

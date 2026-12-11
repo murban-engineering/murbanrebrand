@@ -149,7 +149,7 @@ export function FooterSection() {
             <DialogContent className="max-h-[85vh] max-w-4xl overflow-y-auto p-0">
               <div className="relative overflow-hidden rounded-t-lg">
                 <Image
-                  src="/images/industrial-refinery.jpg"
+                  src="/images/industrial-refinery.webp"
                   alt="Industrial site representing secure engineering operations"
                   width={1600}
                   height={640}

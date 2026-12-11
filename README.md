@@ -6,8 +6,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v
 
 This project is configured for a seamless GitHub Pages deployment:
 
-- `next.config.mjs` exports the app as static files into `out/`.
-- Next.js image optimization is disabled for static hosting compatibility.
+- `next.config.mjs` exports the app as static files into `out/` for GitHub Pages.
+- GitHub Pages builds serve committed WebP assets directly; Vercel builds use the Next.js image optimizer and Vercel's CDN when `VERCEL=1` is supplied.
 - The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the `out/` folder automatically on pushes to `main`.
 - The workflow automatically sets the correct base path for both project Pages sites, such as `/murbanrebrand`, and user or organization Pages sites, such as `owner.github.io`.
 
@@ -26,6 +26,12 @@ pnpm build:pages
 ```
 
 The static site will be generated in `out/`.
+
+## Image delivery
+
+The shared `SiteImage` component uses Vercel image optimization for Vercel builds, which generates responsive modern formats and caches the results on Vercel's CDN. Non-Vercel builds keep static export enabled and use the committed WebP files directly. `vercel.json` applies long-lived caching to static image URLs.
+
+To prepare WebP files for new public images, install Pillow with `python -m pip install Pillow` and run `python scripts/convert-public-images-to-webp.py`. The script keeps sources by default. After reviewing the generated files, run `python scripts/convert-public-images-to-webp.py --replace-originals` to update local references and remove replaced source images.
 
 ## Built with v0
 

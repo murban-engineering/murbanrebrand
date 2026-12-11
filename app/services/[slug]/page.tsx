@@ -109,9 +109,7 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
               width={1600}
               height={500}
               className="h-56 w-full object-cover md:h-72"
-              priority
-              fetchPriority="high"
-              loading="eager"
+              preload
               sizes="(max-width: 768px) 100vw, 1200px"
               quality={70}
             />
